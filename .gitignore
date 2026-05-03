@@ -1,0 +1,146 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+*.log.*
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# IDE-specific files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Build artifacts
+target/
+build/
+.gradle/
+out/
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle
+/build/
+
+# Aether (Maven)
+.repository/
+
+# Eclipse
+.project
+.classpath
+.settings/
+*.launch
+.externalToolBuilders/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Spring Boot
+/target/
+!/src/main/**/target/
+!/src/test/**/target/
+/bin/
+/out/
+.apt_generated
+.factorypath
+
+# STS (Spring Tool Suite)
+.sts4-cache/
+
+# Annotation processing
+.apt_generated/
+.factorypath
+
+# Others
+*.bak
+*.swp
+*~
+.DS_Store
+ehcache*.xml
+hibernate.cfg.xml
+.project
+.settings
+.classpath
+.springBeans
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*.swp
+.fuse_hidden*
+.nfs*
+
+# Intellij
+*.iml
+.idea/
+.gradle/
+build/
+out/
+*.ipr
+*.iws
+.project
+.classpath
+.settings
+.metadata
+local.properties
+.idea_modules
+.DS_Store
+*.iml
+*.iws
+*.ipr
+/target/
+/bin/
+/out/
+.apt_generated
+.factorypath
+.springBeans
+.sts4-cache/
+.vscode/
+.history/
+.classpath
+.project
+.settings
+.metadata
+.idea_modules
+*.log
+*.bak
+*.swp
+*~
+.DS_Store
+ehcache*.xml
+hibernate.cfg.xml
+local.properties
+.fuse_hidden*
+.nfs*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.AppleDouble
+.LSOverride
